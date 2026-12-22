@@ -1,0 +1,11 @@
+# R / RStudio
+.RData
+.Rhistory
+.Rproj.user/
+*.Rproj
+
+# Kunci API, jangan pernah di-upload
+.Renviron
+
+# Info deploy shinyapps.io
+rsconnect/
